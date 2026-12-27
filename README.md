@@ -14,43 +14,35 @@ Right Column (Even Pins)
 
 R1 (Red data, top half)
 1
-2
-G1 (Green data, top half)
+2 G1 (Green data, top half)
 
 B1 (Blue data, top half)
 3
-4
-GND (Ground)
+4 GND (Ground)
 
 R2 (Red data, bottom half)
 5
-6
-G2 (Green data, bottom half)
+6 G2 (Green data, bottom half)
 
 B2 (Blue data, bottom half)
 7
-8
-GND (or E / NC on 64×32)
+8 GND (or E / NC on 64×32)
 
 A (Row address bit 0)
 9
-10
-B (Row address bit 1)
+10 B (Row address bit 1)
 
 C (Row address bit 2)
 11
-12
-D (Row address bit 3 — often unused on 1/8 scan)
+12 D (Row address bit 3 — often unused on 1/8 scan)
 
 CLK (Shift clock)
 13
-14
-LAT / STB (Latch / Strobe)
+14 LAT / STB (Latch / Strobe)
 
 OE (Output Enable, active low)
 15
-16
-GND (Ground)
+16 GND (Ground)
 
 
 Important Wiring & Setup Notes
